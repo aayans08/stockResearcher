@@ -1,12 +1,12 @@
 {
   "summary": {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "n_ideas": 6,
-    "n_scored": 5,
-    "n_beating_spy": 2,
-    "hit_rate_vs_spy": 40.0,
-    "avg_excess_pct": -5.62,
-    "median_excess_pct": -0.31
+    "n_scored": 6,
+    "n_beating_spy": 3,
+    "hit_rate_vs_spy": 50.0,
+    "avg_excess_pct": -0.84,
+    "median_excess_pct": 2.73
   },
   "entries": [
     {
@@ -15,10 +15,10 @@
       "price_at_mention": 365.74,
       "thesis_file": "theses/glp1-second-order.md",
       "chain_summary": "GLP-1 adoption -> injectable supply chain -> qualified fill-finish/coated-stopper capacity (contrarian: de-rated on pill fear)",
-      "price_now": 366.17,
-      "return_pct": 0.12,
-      "spy_return_pct": -1.97,
-      "excess_pct": 2.09
+      "price_now": 370.77,
+      "return_pct": 1.38,
+      "spy_return_pct": -1.35,
+      "excess_pct": 2.73
     },
     {
       "ticker": "SRRK",
@@ -26,10 +26,10 @@
       "price_at_mention": 54.88,
       "thesis_file": "theses/glp1-second-order.md",
       "chain_summary": "GLP-1 weight loss -> 25-40pct lean-mass loss -> muscle-preservation add-on becomes clinical necessity (FRONTIER, high binary risk)",
-      "price_now": 53.63,
-      "return_pct": -2.28,
-      "spy_return_pct": -1.97,
-      "excess_pct": -0.31
+      "price_now": 53.53,
+      "return_pct": -2.46,
+      "spy_return_pct": -1.35,
+      "excess_pct": -1.11
     },
     {
       "ticker": "RMD",
@@ -37,10 +37,10 @@
       "price_at_mention": 209.63,
       "thesis_file": "theses/glp1-second-order.md",
       "chain_summary": "GLP-1 OSA treatment -> reflexive kills-sleep-apnea trade -> but GLP-1 raises diagnosis; CPAP a net beneficiary (contrarian winner)",
-      "price_now": 242.92,
-      "return_pct": 15.88,
-      "spy_return_pct": -1.97,
-      "excess_pct": 17.85
+      "price_now": 239.2,
+      "return_pct": 14.11,
+      "spy_return_pct": -1.35,
+      "excess_pct": 15.46
     },
     {
       "ticker": "FN",
@@ -48,10 +48,10 @@
       "price_at_mention": 499.61,
       "thesis_file": "theses/ai-infrastructure.md",
       "chain_summary": "AI clusters -> bandwidth bottleneck -> optics -> CPO shifts value to laser/fiber-attach assembly (Nvidia optics CM)",
-      "price_now": 307.59,
-      "return_pct": -38.43,
-      "spy_return_pct": -1.97,
-      "excess_pct": -36.46
+      "price_now": 326.07,
+      "return_pct": -34.74,
+      "spy_return_pct": -1.35,
+      "excess_pct": -33.39
     },
     {
       "ticker": "CLF",
@@ -59,11 +59,10 @@
       "price_at_mention": 9.86,
       "thesis_file": "theses/ai-infrastructure.md",
       "chain_summary": "AI+grid -> transformer shortage -> grain-oriented electrical steel -> sole US GOES producer (chokepoint buried in a steel story)",
-      "price_now": null,
-      "return_pct": null,
-      "spy_return_pct": null,
-      "excess_pct": null,
-      "error": "no data in window"
+      "price_now": 12.0,
+      "return_pct": 21.7,
+      "spy_return_pct": -1.35,
+      "excess_pct": 23.05
     },
     {
       "ticker": "GNRC",
@@ -71,10 +70,10 @@
       "price_at_mention": 252.66,
       "thesis_file": "theses/grid-modernization.md",
       "chain_summary": "Electricity demand + 4-7yr interconnect queues -> behind-the-meter generation -> data-center genset backlog inflection on a home-standby base",
-      "price_now": 219.17,
-      "return_pct": -13.25,
-      "spy_return_pct": -1.97,
-      "excess_pct": -11.28
+      "price_now": 219.48,
+      "return_pct": -13.13,
+      "spy_return_pct": -1.35,
+      "excess_pct": -11.78
     }
   ]
 }
