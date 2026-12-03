@@ -1,89 +1,89 @@
 {
-  "as_of": "2026-12-02",
-  "spy_6mo_pct": -2.2,
+  "as_of": "2026-12-03",
+  "spy_6mo_pct": -1.5,
   "entries": [
     {
       "ticker": "VOO",
-      "ret_6mo_pct": -2.2,
-      "spy_6mo_pct": -2.2,
+      "ret_6mo_pct": -1.5,
+      "spy_6mo_pct": -1.5,
       "ratio_vs_spy": 1.0,
       "crowded": false
     },
     {
       "ticker": "NBIS",
-      "ret_6mo_pct": -60.2,
-      "spy_6mo_pct": -2.2,
-      "ratio_vs_spy": 27.3,
+      "ret_6mo_pct": -59.3,
+      "spy_6mo_pct": -1.5,
+      "ratio_vs_spy": 38.5,
       "crowded": false
     },
     {
       "ticker": "LITE",
-      "ret_6mo_pct": -43.6,
-      "spy_6mo_pct": -2.2,
-      "ratio_vs_spy": 19.7,
+      "ret_6mo_pct": -37.4,
+      "spy_6mo_pct": -1.5,
+      "ratio_vs_spy": 24.2,
       "crowded": false
     },
     {
       "ticker": "TSM",
-      "ret_6mo_pct": -14.9,
-      "spy_6mo_pct": -2.2,
-      "ratio_vs_spy": 6.7,
+      "ret_6mo_pct": -14.7,
+      "spy_6mo_pct": -1.5,
+      "ratio_vs_spy": 9.5,
       "crowded": false
     },
     {
       "ticker": "ASML",
-      "ret_6mo_pct": -21.7,
-      "spy_6mo_pct": -2.2,
-      "ratio_vs_spy": 9.8,
+      "ret_6mo_pct": -23.8,
+      "spy_6mo_pct": -1.5,
+      "ratio_vs_spy": 15.4,
       "crowded": false
     },
     {
       "ticker": "WKHS",
-      "ret_6mo_pct": -3.2,
-      "spy_6mo_pct": -2.2,
-      "ratio_vs_spy": 1.5,
+      "ret_6mo_pct": -6.7,
+      "spy_6mo_pct": -1.5,
+      "ratio_vs_spy": 4.3,
       "crowded": false
     },
     {
       "ticker": "WST",
-      "ret_6mo_pct": 18.6,
-      "spy_6mo_pct": -2.2,
-      "ratio_vs_spy": -8.4,
+      "ret_6mo_pct": 15.4,
+      "spy_6mo_pct": -1.5,
+      "ratio_vs_spy": -10.0,
       "crowded": false
     },
     {
       "ticker": "SRRK",
-      "ret_6mo_pct": 20.7,
-      "spy_6mo_pct": -2.2,
-      "ratio_vs_spy": -9.4,
-      "crowded": false
+      "ret_6mo_pct": 25.4,
+      "spy_6mo_pct": -1.5,
+      "ratio_vs_spy": -16.5,
+      "crowded": true
     },
     {
       "ticker": "RMD",
-      "ret_6mo_pct": 29.3,
-      "spy_6mo_pct": -2.2,
-      "ratio_vs_spy": -13.3,
+      "ret_6mo_pct": 27.5,
+      "spy_6mo_pct": -1.5,
+      "ratio_vs_spy": -17.8,
       "crowded": true
     },
     {
       "ticker": "FN",
-      "ret_6mo_pct": -48.4,
-      "spy_6mo_pct": -2.2,
-      "ratio_vs_spy": 21.9,
+      "ret_6mo_pct": -51.5,
+      "spy_6mo_pct": -1.5,
+      "ratio_vs_spy": 33.4,
       "crowded": false
     },
     {
       "ticker": "CLF",
-      "ret_6mo_pct": -15.1,
-      "spy_6mo_pct": -2.2,
-      "ratio_vs_spy": 6.8,
+      "ret_6mo_pct": -14.6,
+      "spy_6mo_pct": -1.5,
+      "ratio_vs_spy": 9.4,
       "crowded": false
     },
     {
       "ticker": "GNRC",
-      "ret_6mo_pct": -19.0,
-      "spy_6mo_pct": -2.2,
-      "ratio_vs_spy": 8.6,
+      "ret_6mo_pct": -19.4,
+      "spy_6mo_pct": -1.5,
+      "ratio_vs_spy": 12.6,
       "crowded": false
     }
   ]
