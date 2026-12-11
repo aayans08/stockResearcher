@@ -1,11 +1,11 @@
 {
   "summary": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-11",
     "n_ideas": 6,
-    "n_scored": 5,
+    "n_scored": 6,
     "n_beating_spy": 3,
-    "hit_rate_vs_spy": 60.0,
-    "avg_excess_pct": -0.88,
+    "hit_rate_vs_spy": 50.0,
+    "avg_excess_pct": -1.57,
     "median_excess_pct": 0.99
   },
   "entries": [
@@ -26,11 +26,10 @@
       "price_at_mention": 54.88,
       "thesis_file": "theses/glp1-second-order.md",
       "chain_summary": "GLP-1 weight loss -> 25-40pct lean-mass loss -> muscle-preservation add-on becomes clinical necessity (FRONTIER, high binary risk)",
-      "price_now": null,
-      "return_pct": null,
-      "spy_return_pct": null,
-      "excess_pct": null,
-      "error": "no data in window"
+      "price_now": 50.78,
+      "return_pct": -7.47,
+      "spy_return_pct": -2.45,
+      "excess_pct": -5.02
     },
     {
       "ticker": "RMD",
